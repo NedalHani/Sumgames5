@@ -1,0 +1,7 @@
+const loader = new THREE.GLTFLoader();
+loader.load('toyota_camry.glb', function (gltf) {
+  const car = gltf.scene;
+  car.scale.set(1.5, 1.5, 1.5);
+  scene.add(car);
+  trafficCars.push(car);
+});
